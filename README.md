@@ -1,5 +1,9 @@
 # 小六壬 · 一念之间
 
+**在线体验：[xiaoliuren-h5.vercel.app](https://xiaoliuren-h5.vercel.app/)**
+
+直接打开即可使用，无需登录。公开页面由 Vercel 托管。
+
 中文移动端民俗体验 Demo，只有首页和问事对话页。民俗体验 · 仅供娱乐。
 
 ## 使用
