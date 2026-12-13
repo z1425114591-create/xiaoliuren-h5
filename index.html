@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#132d32">
+  <meta name="description" content="一念起，六宫应。小六壬民俗体验，把心里的小事慢慢说。">
+  <title>小六壬 · 一念之间</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="home" class="home" aria-label="小六壬首页">
+      <div class="night-scene" aria-hidden="true"></div>
+      <header class="home-header"><a class="wordmark" href="#" aria-label="小六壬首页"><span class="brand-seal">六<br>壬</span><span>一念之间</span></a><span class="quiet-label">一事一问 · 三数起课</span></header>
+      <div class="home-layout">
+        <div class="ritual">
+          <div class="intro"><p class="eyebrow">听 风 观 月 · 问 心 中 事</p><h1>小六壬<span class="title-seal">问事</span></h1><p class="intro-sub">给此刻的犹豫，一个轻轻的回应。</p></div>
+          <div class="wheel-wrap"><div id="home-wheel" class="wheel" aria-hidden="true"></div><button id="wheel-start" class="wheel-center" aria-label="开始问一件事"><span class="center-tiny">静 心</span><span class="center-main">问</span><span class="center-tiny">轻 触 起 念</span></button><span class="wheel-side left">心有所念</span><span class="wheel-side right">事有所应</span></div>
+          <div class="ritual-caption"><span></span> 一念起，六宫应 <span></span></div>
+        </div>
+        <div class="home-content">
+          <form id="question-form" class="question-form">
+            <label for="question">此刻，你想问什么？<span>从一件小事开始</span></label>
+            <div class="question-input-wrap"><input id="question" maxlength="120" autocomplete="off" placeholder="把心里的那件事，说给我听…" required><button class="start-button" type="submit" aria-label="开始问事"><span>问一问</span><span aria-hidden="true">↗</span></button></div>
+            <p id="question-error" class="error" role="alert"></p>
+          </form>
+          <div class="examples-title"><span>或选一件，轻轻问</span><span class="little-star">✧</span></div>
+          <div class="examples">
+            <button class="example" data-question="要不要主动给他发消息？" data-kind="love"><span class="example-icon">♡</span><span><small>心意 · 关系</small><strong>要不要主动给他发消息？</strong></span><span class="example-arrow">↗</span></button>
+            <button class="example" data-question="面试后要不要跟进？" data-kind="work"><span class="example-icon">◇</span><span><small>际遇 · 工作</small><strong>面试后要不要跟进？</strong></span><span class="example-arrow">↗</span></button>
+            <button class="example" data-question="丢的耳机从哪儿找起？" data-kind="lost"><span class="example-icon">⌕</span><span><small>寻觅 · 失物</small><strong>丢的耳机从哪儿找起？</strong></span><span class="example-arrow">↗</span></button>
+            <button class="example" data-question="周末要不要赴朋友的约？" data-kind="daily"><span class="example-icon">☾</span><span><small>日常 · 小选择</small><strong>周末要不要赴朋友的约？</strong></span><span class="example-arrow">↗</span></button>
+          </div>
+          <p class="home-note">不急着寻答案，先听听自己的心。</p>
+        </div>
+      </div>
+      <footer class="home-footer"><span class="footer-line"></span> 民俗体验 · 仅供娱乐 <span class="footer-line"></span></footer>
+      <svg class="mountain" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 94Q80 42 144 72T260 62 400 93 540 70 690 89 850 48 980 81 1200 33V120H0Z" fill="#78948a" opacity=".06"/><path d="M0 102Q110 74 210 99T390 84 550 108 740 84 950 100 1200 68" fill="none" stroke="#b9bd9c" opacity=".15"/></svg>
+    </section>
+    <section id="chat" class="chat" aria-label="问事对话" hidden>
+      <header class="chat-header"><button id="back-home" class="icon-button" aria-label="返回首页">‹</button><div class="chat-heading"><strong>小六壬<span>一念之间</span></strong><small id="chat-status">一事一问 · 静心起课</small></div><button id="new-question" class="text-button">重新问事</button></header>
+      <div id="messages" class="messages" role="log" aria-label="问事消息" aria-live="polite"></div>
+      <div class="composer-area"><div id="follow-chips" class="follow-chips"></div><form id="follow-form" class="composer"><input id="follow-input" maxlength="160" aria-label="继续追问同一件事" autocomplete="off" placeholder="起课后，可以继续聊这件事" disabled><button id="follow-send" type="submit" class="send-button" aria-label="发送追问" disabled>↑</button></form><p class="chat-footnote">民俗体验 · 仅供娱乐<span id="same-reading"></span></p></div>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <dialog id="export-dialog" class="export-dialog"><div class="export-head"><strong>这一念，留作纪念</strong><button id="close-export" class="icon-button" aria-label="关闭签卡预览">×</button></div><img id="card-preview" alt="本次问事的签卡"><a id="save-card" class="gold-button" download="小六壬签卡.png">下载 PNG 签卡 ↓</a><p>也可以长按图片保存</p></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
